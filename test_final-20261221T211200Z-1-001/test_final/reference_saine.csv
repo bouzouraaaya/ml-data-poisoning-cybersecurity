@@ -1,0 +1,4 @@
+modele,precision,recall,f1,pr_auc,recall_cible,temps_entrainement_s,temps_inference_s
+LR,0.7788,0.9324,0.8487,0.9339,0.9654,18.3,0.147
+RF,0.9046,0.8983,0.9014,0.9745,0.981,25.32,0.803
+XGB,0.9126,0.899,0.9058,0.9764,0.9807,14.23,0.282
